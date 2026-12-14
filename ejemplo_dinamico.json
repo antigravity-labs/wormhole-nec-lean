@@ -1,0 +1,38 @@
+{
+ "general (symbolic)": {
+  "theta_+ -> 0 at r0, t=0": true,
+  "k_+(theta_+) = -G(k,k) = -8 pi T(k,k) at r0, t=0": true,
+  "8 pi T(k+,k+) at r0, t=0 = (b'-1)/(r0^2 a^2) - 2 e^(-2Phi) a''/a": true,
+  "theta_- -> 0 at r0, t=0": true,
+  "k_-(theta_-) = -G(k,k) = -8 pi T(k,k) at r0, t=0": true,
+  "8 pi T(k-,k-) at r0, t=0 = (b'-1)/(r0^2 a^2) - 2 e^(-2Phi) a''/a": true
+ },
+ "strong recollapse eps=1/2, w=2": {
+  "eps": "1/2",
+  "w": "2",
+  "8 pi (rho + p_r) at r0, t0": "16/9",
+  "value": 1.7777777777777777,
+  "8 pi (rho + p_t) at r0, t0": "8/3",
+  "value_t": 2.6666666666666665,
+  "flux T_tr at r0, t0": "0",
+  "theta_+ at r0, t0": "0",
+  "k(theta_+) at r0, t0": "-16/9",
+  "k(theta) value": -1.7777777777777777,
+  "NEC holds at (r0, t0) (diagonal T: rho+p_r >= 0 and rho+p_t >= 0)": true,
+  "light throat (theta = 0 and k(theta) > 0)": false
+ },
+ "weak recollapse eps=1/20, w=1": {
+  "eps": "1/20",
+  "w": "1",
+  "8 pi (rho + p_r) at r0, t0": "-758/441",
+  "value": -1.7188208616780045,
+  "8 pi (rho + p_t) at r0, t0": "2/21",
+  "value_t": 0.09523809523809523,
+  "flux T_tr at r0, t0": "0",
+  "theta_+ at r0, t0": "0",
+  "k(theta_+) at r0, t0": "758/441",
+  "k(theta) value": 1.7188208616780045,
+  "NEC holds at (r0, t0) (diagonal T: rho+p_r >= 0 and rho+p_t >= 0)": false,
+  "light throat (theta = 0 and k(theta) > 0)": true
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "A''(u)": "u**2*(-10*u*(-3*u*(sin(1/u) + 2) + cos(1/u)) - sin(1/u))",
+ "A''(u_n) = -u_n^2 + 90 u_n^4": true,
+ "A''(u_n) < 0 for n = 2..200 (all n >= 2: u_n^2 < 1/90)": true,
+ "u_2^2 < 1/90": true,
+ "A''(u_n) values n=1,2,3,10": [
+  0.007441433732018665,
+  -0.0027503504120365793,
+  -0.0018805400964768352,
+  -0.0002358658868759013
+ ],
+ "A'' -> 0 as u -> 0 (C^2 at 0)": true,
+ "note": "A(u) - u^6 = u^6 (1 + sin(1/u)) >= 0, so A(u) >= u^6 > 0 = A(0) for u != 0 (strict min)",
+ "C-infinity B(u)=exp(-1/u^2)(2+sin(1/u^4)): B''(v_n) < 0 for n = 1..200": true,
+ "closed form: B''(v_n) = exp(-x)(12x^3 - 18x^2 - 16x^5), x = v_n^-2": true,
+ "12x^3 - 18x^2 - 16x^5 = -2x^2(8x^3 - 6x + 9) < 0 for x > 0 (8x^3-6x+9 >= 7), so B''(v_n) < 0 for ALL n": true,
+ "closed form: A''(u_n) = u_n^2 (90 u_n^2 - 1) < 0 iff u_n^2 < 1/90 (all n >= 2, u_n decreasing)": true,
+ "B''(v_n) sign sample n=1,5,50 (mantissa only, values ~exp(-1/u^2))": [
+  "-160.33",
+  "-314.98",
+  "-0.54272"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "g_uu = 0 (l = d_u null)": true,
+ "Gamma^a_uu = 0 (l affine geodesic)": true,
+ "theta = 2 R'/R": true,
+ "G_uu = -2 R''/R": true,
+ "8 pi T(l,l) = -[B''/(1+B) - B'^2/(2(1+B)^2)]": true,
+ "B'' at sin=s, cos=0, x=u^-2": "-2*x**2*(8*s*x**3 - 2*s*x + 3*s - 4*x + 6) * exp(-x)",
+ "B'' at sin=+1 = exp(-x)(12x^3 - 18x^2 - 16x^5)": true,
+ "B'' at sin=-1 = exp(-x)(4x^3 - 6x^2 + 16x^5)": true,
+ "B' at sin=s, cos=0": "2*x**(3/2)*(s + 2)*exp(-x)",
+ "8 pi T(l,l) at sin=-1 (closed form)": "2*x**2*(x - (exp(x) + 1)*(8*x**3 + 2*x - 3))/(exp(x) + 1)**2",
+ "8 pi T(l,l) at sin=+1 (closed form)": "2*x**2*(9*x + (exp(x) + 3)*(8*x**3 - 6*x + 9))/(exp(x) + 3)**2",
+ "x'_n = (3pi/2+2pi n)^(1/2) >= 1 for n >= 0": true,
+ "8 pi T at sin=-1 == 2x^2(x-(e^x+1)P)/(e^x+1)^2, P=8x^3+2x-3": true,
+ "P - x = 8x^3+x-3 increasing, =6 at x=1 (so T(l,l)(u'_n) < 0 for all n >= 0)": true,
+ "Q = 8x^3-6x+9 > 0 on x>0 (min 7 at x=1/2), so T(l,l)(u_n) > 0": true,
+ "area: B(u) >= exp(-1/u^2) > 0 for u != 0 (2 + sin >= 1), B(0) = 0 -> strict minimum for every f": true,
+ "numeric control: 8 pi T(l,l)(u'_n) < 0, n = 0..200": true,
+ "numeric control: 8 pi T(l,l)(u_n) > 0, n = 1..200": true,
+ "theta^(k)(0+) = 0, k = 0..3 (B flat; all k by flatness)": true,
+ "8 pi T(l,l) -> 0 at the throat": true
+}

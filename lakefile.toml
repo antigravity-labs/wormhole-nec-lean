@@ -1,0 +1,11 @@
+name = "WormholeNEC"
+version = "1.0.0"
+defaultTargets = ["Wormhole"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"  # = fc4f59e577feb1a4956671bc04ac18aaaf8cd842, pinned in lake-manifest.json
+
+[[lean_lib]]
+name = "Wormhole"

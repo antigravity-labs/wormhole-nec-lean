@@ -1,0 +1,36 @@
+{
+ "static checks": {
+  "Lobo 0710.4474 eq. tauWH: p_r = -tau": true,
+  "Lobo 0710.4474 eq. pressureWH: p_t": true,
+  "Lobo throat: tau(r0) = 1/(8 pi r0^2)": true,
+  "Lobo throat: p(r0) = (1 - b'(r0))(1 + r0 Phi'(r0))/(16 pi r0^2)": true,
+  "offdiagonal orthonormal components vanish": true,
+  "p_t equal in both angular directions": true,
+  "rho = b'/(8 pi r^2)": true,
+  "p_r = [-b/r^3 + 2(1-b/r)Phi'/r]/(8 pi)": true,
+  "p_t = (r/2)[(rho - tau)Phi' - tau'] - tau": true,
+  "rho + p_r = [(b'r - b)/r^3 + 2(1-b/r)Phi'/r]/(8 pi)": true,
+  "throat b(r0)=r0: 8 pi (rho+p_r) = (b'(r0) - 1)/r0^2": true,
+  "G(k,k) = 8 pi (rho + p_r) for k = e_t + e_r": true,
+  "embedding d^2r/dz^2 = (b - b' r)/(2 b^2)": true
+ },
+ "static expressions": {
+  "rho": "Derivative(b(r), r)/(8*pi*r**2)",
+  "p_r": "(2*r**2*Derivative(Phi(r), r) - 2*r*b(r)*Derivative(Phi(r), r) - b(r))/(8*pi*r**3)",
+  "p_t": "(2*r**3*(Derivative(Phi(r), r)**2 + Derivative(Phi(r), (r, 2))) + r**2*(-2*b(r)*Derivative(Phi(r), r)**2 - 2*b(r)*Derivative(Phi(r), (r, 2)) - Derivative(Phi(r), r)*Derivative(b(r), r) + 2*Derivative(Phi(r), r)) - r*(b(r)*Derivative(Phi(r), r) + Derivative(b(r), r)) + b(r))/(16*pi*r**3)",
+  "8pi(rho+p_r) at throat (b1 = b'(r0), P1 = Phi'(r0))": "(b1 - 1)/r0**2"
+ },
+ "dynamic a(t) checks": {
+  "a=1 reduces to static rho + p_r": true,
+  "theta_+ = theta_- = 2 e^{-Phi} a'/a at b(r)=r (zero iff a' = 0)": true,
+  "8pi T(k+-,k+-) at b(r)=r = (b'-1)/(r^2 a^2) + 2 e^{-2Phi}(a'^2/a^2 - a''/a)": true
+ },
+ "dynamic expressions": {
+  "8pi(rho+p_r)": "-2*exp(-2*Phi(r))*Derivative(a(t), (t, 2))/a(t) + 2*exp(-2*Phi(r))*Derivative(a(t), t)**2/a(t)**2 + 2*Derivative(Phi(r), r)/(r*a(t)**2) - 2*b(r)*Derivative(Phi(r), r)/(r**2*a(t)**2) + Derivative(b(r), r)/(r**2*a(t)**2) - b(r)/(r**3*a(t)**2)",
+  "8pi T_{t r} (flux)": "2*sqrt((r - b(r))/r)*exp(-Phi(r))*Derivative(Phi(r), r)*Derivative(a(t), t)/a(t)**2",
+  "8pi T(k+,k+)": "4*sqrt(1 - b(r)/r)*exp(-Phi(r))*Derivative(Phi(r), r)*Derivative(a(t), t)/a(t)**2 - 2*exp(-2*Phi(r))*Derivative(a(t), (t, 2))/a(t) + 2*exp(-2*Phi(r))*Derivative(a(t), t)**2/a(t)**2 + 2*Derivative(Phi(r), r)/(r*a(t)**2) - 2*b(r)*Derivative(Phi(r), r)/(r**2*a(t)**2) + Derivative(b(r), r)/(r**2*a(t)**2) - b(r)/(r**3*a(t)**2)",
+  "8pi T(k-,k-)": "-4*sqrt(1 - b(r)/r)*exp(-Phi(r))*Derivative(Phi(r), r)*Derivative(a(t), t)/a(t)**2 - 2*exp(-2*Phi(r))*Derivative(a(t), (t, 2))/a(t) + 2*exp(-2*Phi(r))*Derivative(a(t), t)**2/a(t)**2 + 2*Derivative(Phi(r), r)/(r*a(t)**2) - 2*b(r)*Derivative(Phi(r), r)/(r**2*a(t)**2) + Derivative(b(r), r)/(r**2*a(t)**2) - b(r)/(r**3*a(t)**2)",
+  "theta_+": "2*exp(-Phi(r))*Derivative(a(t), t)/a(t) + 2*sqrt(1 - b(r)/r)/(r*a(t))",
+  "theta_-": "2*exp(-Phi(r))*Derivative(a(t), t)/a(t) - 2*sqrt(1 - b(r)/r)/(r*a(t))"
+ }
+}
